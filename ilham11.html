@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Jaya</title>
+  <link rel="stylesheet" href="ilham11.css">
+</head>
+<body>
+
+  <header>
+    <h1>TOKO JAYA</h1>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#kontak">Kontak</a>
+      <button id="keranjangBtn">Keranjang (0)</button>
+    </nav>
+  </header>
+
+  <section id="beranda" class="banner">
+    <h2>Selamat Datang di Toko Jaya</h2>
+    <p>Temukan koleksi produk terbaik dengan harga terjangkau!</p>
+    <a href="#produk" class="btn">Lihat Produk</a>
+  </section>
+
+  <section id="produk">
+    <h2>Daftar Produk Pilihan</h2>
+
+    <div class="kontrol">
+      <input type="text" id="cari" placeholder="Cari produk...">
+      <select id="filter">
+        <option value="semua">Semua Kategori</option>
+        <option value="topi">Topi</option>
+        <option value="pakaian">Pakaian</option>
+        <option value="aksesoris">Aksesoris</option>
+      </select>
+    </div>
+
+    <div id="daftarProduk" class="produk-grid"></div>
+  </section>
+
+  <section id="keranjang">
+    <h2>Keranjang Belanja</h2>
+    <div id="isiKeranjang">Keranjang masih kosong.</div>
+    <h3>Total: Rp<span id="total">0</span></h3>
+    <button id="checkoutBtn">Lanjut Checkout</button>
+  </section>
+
+  <section id="checkout">
+    <h2>Checkout</h2>
+    <form id="formCheckout">
+      <input type="text" id="nama" placeholder="Nama Lengkap">
+      <input type="text" id="telepon" placeholder="Nomor Telepon">
+      <textarea id="alamat" placeholder="Alamat Lengkap"></textarea>
+
+      <select id="pembayaran">
+        <option value="">Pilih Pembayaran</option>
+        <option value="COD">COD</option>
+        <option value="Transfer">Transfer</option>
+      </select>
+
+      <div id="ringkasan"></div>
+      <button type="submit">Kirim Pesanan</button>
+    </form>
+  </section>
+
+  <section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>Toko Jaya adalah toko online simulasi yang menyediakan berbagai kebutuhan fashion dengan harga terjangkau.</p>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <p>Instagram: @tokojaya</p>
+    <p>WhatsApp: 085764326789</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Toko Jaya</p>
+  </footer>
+
+  <script src="ilham11.js" defer></script>
+</body>
+</html>
